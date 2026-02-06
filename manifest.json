@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "AWS Account Name Replace for AWS Enterprise page",
+  "version": "0.1",
+  "description": "A Chrome extension to augment account ids with user-defined names on the AWS SSO page.",
+  "content_scripts": [
+    {
+      "matches": [ "https://d-9067a83df4.awsapps.com/*" ],
+      "js": [ "replaceName.js" ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "matches": [ "https://d-9067a83df4.awsapps.com/*" ],
+      "resources": [ "accountList.json" ]
+    }
+  ]
+}
